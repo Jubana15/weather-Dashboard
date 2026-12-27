@@ -1,41 +1,23 @@
-Weather Dashboard 🌤️
+Weather Dashboard 🌦️
 
-Project Description
-
-Weather Dashboard is a beginner-friendly web development project built using HTML and CSS. It displays a sample current weather card and a 7-day weather forecast.
-
-Technologies Used
-
-- HTML
-- CSS
+A responsive weather dashboard built using HTML, CSS, and JavaScript.
 
 Features
 
-- City search input field
-- Current weather display
-- Temperature and weather condition
-- Wind speed and humidity
-- 7-day weather forecast
-- Responsive layout
+- Responsive user interface
+- City-based weather search
+- Weather information display
 
-Project Structure
+Technologies Used
 
-- index.html – Website structure
-- style.css – Website design and styling
-- README.md – Project documentation
+- HTML5
+- CSS3
+- JavaScript
 
-How to Run
+Live Demo
 
-1. Download or clone the project.
-2. Open the project folder.
-3. Open index.html in a web browser.
+https://jubana15.github.io/weather-Dashboard/
 
-Note
+GitHub Repository
 
-This version uses sample weather data. Real-time weather API integration is not included.
-
-Created By
-
-Jubana Sarmu R
-
-Full Stack Engineer Intern – SkillMe
+https://github.com/Jubana15/weather-Dashboard
